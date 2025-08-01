@@ -1,0 +1,280 @@
+---
+title: "Links to Published Works"
+subtitle: ""
+description: ""
+author: 
+  - name: "Dan Swart, CPA (ret)"
+date: today
+date-format: long
+# bibliography: manual-refs.bib
+format:
+  html:
+    resources:
+      - reference-backlinks.js
+    include-after-body:    
+      - text: |
+          # <script type="text/javascript" src="reference-backlinks.js"></script>
+    default: true         
+    code-copy: true
+    code-link: true        # This adds individual buttons
+    code-fold: true        # Hide code by default, show on click
+    code-summary: "Show the code"
+    code-overflow: wrap
+    code-block-bg: "#FAEBD7"
+    code-block-border-left: "#31BAE9"
+    embed-resources: true
+    include-in-header: header.html
+    css:
+      - swart.css
+      - tachyons.min.css
+      - r-colors.css
+    fontsize: 18pt
+    lightbox: true
+    page-layout: full
+    fig-width: 12
+    fig-height: 10
+    fig-dpi: 300
+    html-math-method: katex
+    df-print: paged
+    toc: true
+    toc-float: true
+    citeproc: true
+    link-citations: true
+    linestretch: 1.0
+    
+    
+    
+  typst:
+    fig-width: 12
+    fig-height: 10
+    fig-dpi: 300
+    margin:
+      x: 1in
+      y: 1in
+    toc: true
+    fontsize: 14pt
+    mainfont: "Cabin"
+    
+  revealjs:
+    slide-number: true
+    transition: fade
+    code-overflow: wrap
+    center: true
+    smaller: true
+    scrollable: true
+    chalkboard: true
+    multiplex: false
+    theme: solarized
+    reference-location: margin
+    logo: img/red-cross-640-435.png
+    footer: "Footer text"
+    code-block-height: 650px
+
+
+
+  # docx:
+  #   highlight-style: github
+  #   fig_caption: true
+
+
+
+editor: source
+
+quarto:
+  render:
+    cache-refresh: true
+
+
+# for .qmd filesd
+execute:
+  echo: true
+  message: false
+  warning: false
+  eval: true
+  fig-width: 12
+  fig-height: 10
+
+
+# for .rmd files
+knitr:
+  opts_chunk:
+    echo: true
+    error: false
+    warning: false
+    message: false
+    cache: false
+
+---
+
+
+```{r}
+#| label: setup
+#| include: false
+
+# Prevent scientific notation globally
+options(scipen = 999)
+
+# load libraries
+library(readxl)
+library(writexl) 
+library(tidyr) 
+library(readr) 
+library(purrr) 
+library(stringr) 
+library(forcats) 
+library(lubridate) 
+library(janitor) 
+library(ggtext) 
+library(paletteer) 
+library(viridis) 
+library(RColorBrewer) 
+library(wesanderson) 
+library(dutchmasters) 
+library(gghighlight) 
+library(monochromeR) 
+library(ggforce) 
+library(ggthemes)
+library(gt)
+library(gtExtras)
+library(tidyverse)
+library(plotly)
+library(ggplot2)
+library(tibble)
+library(patchwork)
+library(ppcor)
+library(ggplot2)
+library(corrplot)
+library(ggcorrplot)
+library(car)
+library(WRS2)
+library(boot)
+library(BayesFactor)
+library(pwr)
+library(qgraph)
+library(scales)
+library(here)
+library(ggdag)      # For plotting DAGs
+library(dagitty)    # For working with DAG logic
+library(DiagrammeR) # For complete control of the layout
+library(knitr)      # For controlling rendering
+library(kableExtra) # For tables summarizing results
+library(DT)         # For rendering content that kableExtra cannot (symbols)
+library(lavaan)     # For latent variable analysis
+library(ggpubr)
+library(rethinking)
+library(broom)
+
+
+# Force dplyr's select to take precedence
+select <- dplyr::select
+filter <- dplyr::filter
+
+# Set global theme for consistent plots
+theme_set(theme_minimal(base_size = 20) + 
+          theme(
+    plot.title = element_text(face = "bold", size = 26),    # adjust title size
+    plot.subtitle = element_text(face = "bold", size = 24), # adjust subtitle size
+    axis.title.x = element_text(face = "bold", size = 22),
+    axis.title.y = element_text(face = "bold", size = 22),
+    axis.text.x = element_text(face = "bold", size = 22, angle = 45, hjust = 1),
+    legend.position = "bottom",
+    strip.text = element_text(face = "bold"),
+    panel.spacing.x = unit(1.5, "cm"),  # Horizontal spacing only
+    panel.spacing.y = unit(1.5, "cm"),   # Vertical spacing only
+    plot.margin = margin(20, 20, 20, 20, "pt")
+    )
+)
+
+
+# Set seed for reproducibility
+set.seed(123)
+
+```
+<br>
+<br>
+
+## Housed at Quarto.pub
+
+
+https://danswart.quarto.pub/scuc28yearsofdata/
+
+[SCUC 28 Years of Data](https://danswart.quarto.pub/scuc28yearsofdata/)
+
+
+
+
+## Housed at Netlify.com
+
+https://uncommonboardadvice.netlify.app/
+
+[Uncommon Board Advice](https://uncommonboardadvice.netlify.app/)
+
+
+
+https://29yearsofdatascuc.netlify.app/
+
+[29 Years of Growth and Accomplishment at SCUC-ISD as Context for Today’s Decisions](https://29yearsofdatascuc.netlify.app/)
+
+
+
+
+https://txhb2analysis.netlify.app/
+
+[Analysis of Texas HB2 by DS](https://txhb2analysis.netlify.app/)
+
+
+
+
+https://ryb-book.netlify.app/
+
+[Reimagine Your Business A Personalized Guide to Becoming a Winner at Business](https://ryb-book.netlify.app/)
+
+
+
+
+https://be-unique.netlify.app/#1
+
+[Be Unique Slide Deck](https://be-unique.netlify.app/#1)
+
+<br>
+
+
+## Housed at shinyapps.io
+
+### Calculate How Much You Need in Sales Shiny App
+
+https://www.shinyapps.io/admin/#/application/10401391
+
+[Calculate How Much You Need in Sales Shiny App](https://danswart.shinyapps.io/calculatehowmuchyouneedinsales/)
+
+
+
+
+
+
+### Profit Improvement Potential Shiny App
+
+https://www.shinyapps.io/admin/#/application/10535363
+
+[Profit Improvement Potential Shiny App](https://danswart.shinyapps.io/pipcalc/)
+
+
+
+
+### Price Hikes & Discounts Calculator Shiny App
+
+https://www.shinyapps.io/admin/#/application/10515918
+
+[Price Hikes & Discounts Calculator Shiny App](https://danswart.shinyapps.io/price-hikes-discounts-calculator/)
+
+
+
+
+
+
+
+
+
+
+
+
